@@ -19,3 +19,20 @@
     "email_id": "harishSinha@gmail.com",
     "phone_no": "0987654321"
 }`
+
+## 2. Get By UserId -
+### Request -
+`curl --location --request GET 'http://localhost:8081/auth/v1/user/806e1c24-78c5-46d0-82b0-e0ff351a7c02' \
+--header 'accept: */*'
+`
+ 
+### Response - 
+`{
+    "id": "806e1c24-78c5-46d0-82b0-e0ff351a7c02",
+    "first_name": "Sonu",
+    "last_name": "Motu",
+    "email_id": "sonuChhapri@gmail.com",
+    "phone_no": "1111111111"
+}`
+
+
